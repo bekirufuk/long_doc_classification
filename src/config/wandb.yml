@@ -1,0 +1,3 @@
+# Weights & Biases tracking defaults (enabled when log_to_wandb: True in finetune.yml)
+project: 'Long Document Classification'
+job_type: 'finetuning'

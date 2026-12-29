@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you reference this codebase or its experimental findings, please cite the accompanying M.Sc. thesis."
+title: "Transformers Using Local Attention Mappings for Long Text Document Classification"
+authors:
+  - family-names: "Haman"
+    given-names: "Bekir Ufuk"
+date-released: 2023-12-07
+url: "https://github.com/bekirufuk/long_doc_classification"
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Transformers Using Local Attention Mappings for Long Text Document Classification"
+  authors:
+    - family-names: "Haman"
+      given-names: "Bekir Ufuk"
+  institution:
+    name: "İzmir Institute of Technology"
+  department: "Department of Computer Engineering"
+  year: 2023
+  month: 12
+  url: "https://gcris.iyte.edu.tr/entities/publication/6802e2a8-b594-46b3-8fa0-2437501bee93"

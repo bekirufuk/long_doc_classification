@@ -1,0 +1,7 @@
+# Dataset paths and sequence length bounds used by src/data_processer/
+dataset_name: 'refined_patents'
+raw_data_dir: 'data/refined_patents'
+max_seq_length: 4096
+min_word_count: 509
+max_word_count: 4078
+ipc_sections: ['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H']
