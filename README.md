@@ -103,7 +103,7 @@ Raw PatentsView dumps are listed in `data/refined_patents/data_urls.txt` and pro
 
 ## Citation & References
 
-Full thesis text is archived on [İYTE GCRIS](https://gcris.iyte.edu.tr/entities/publication/6802e2a8-b594-46b3-8fa0-2437501bee93) and attached under [Releases](https://github.com/bekirufuk/long_doc_classification/releases). You can also use GitHub's **Cite this repository** button (`CITATION.cff`).
+Full thesis text is archived on [İYTE GCRIS](https://gcris.iyte.edu.tr/entities/publication/6802e2a8-b594-46b3-8fa0-2437501bee93) and included in [`docs/Bekir-Ufuk-Haman-MSc-Thesis-2023.pdf`](docs/Bekir-Ufuk-Haman-MSc-Thesis-2023.pdf). You can also use GitHub's **Cite this repository** button (`CITATION.cff`).
 
 1. I. Beltagy, M. E. Peters, and A. Cohan, *"Longformer: The Long-Document Transformer,"* arXiv:2004.05150, 2020.
 2. M. Zaheer et al., *"Big Bird: Transformers for Longer Sequences,"* NeurIPS / arXiv:2007.14062, 2020.
